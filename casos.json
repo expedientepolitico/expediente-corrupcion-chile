@@ -154,7 +154,7 @@
     "sector": "Derecha",
     "nivel": "Nacional",
     "comuna": null,
-    "imagen": null,
+    "imagen": "https://www.bcn.cl/historiapolitica/getimagenbiografia/Joaqu%C3%ADn_Jos%C3%A9_Lav%C3%ADn_Le%C3%B3n.jpg",
     "anioInicio": 2024,
     "anioFin": null,
     "monto": 108.87,
@@ -988,7 +988,7 @@
   },
   {
     "id": "m-recoletajadue",
-    "titulo": "Caso Farmacias Populares",
+    "titulo": "Caso Farmacias Populares [Posible caso de Lawfare]",
     "personas": "Daniel Jadue, exalcalde",
     "partido": "PC",
     "sector": "Izquierda",
@@ -1003,7 +1003,7 @@
     "delito": null,
     "estadoCategoria": "formalizado",
     "estado": "Acusado; audiencia de preparación de juicio oral el 29 de octubre de 2026 (la Fiscalía pide más de 18 años)",
-    "descripcion": "La Fiscalía Centro Norte acusa al exalcalde de Recoleta de fraude al fisco reiterado, estafa, cohecho y un delito concursal por irregularidades en la Asociación Chilena de Municipalidades con Farmacias Populares (Achifarp), que presidía, y solicita más de 18 años de presidio. La investigación se cerró en enero de 2026 y la audiencia de preparación del juicio oral, reprogramada varias veces, se realizó el 29 de octubre de 2026; no se verificó aún la fecha del juicio. Jadue sostiene su inocencia.",
+    "descripcion": "La Fiscalía Centro Norte acusa al exalcalde de Recoleta de fraude al fisco reiterado, estafa, cohecho y un delito concursal por irregularidades en la Asociación Chilena de Municipalidades con Farmacias Populares (Achifarp), que presidía, y solicita más de 18 años de presidio. La investigación se cerró en enero de 2026 y la audiencia de preparación del juicio oral, reprogramada varias veces, se realizó el 29 de octubre de 2026; no se verificó aún la fecha del juicio. Jadue sostiene su inocencia y es posiblemente un caso de lawfare, los abogados y Eduardo Lagos, Mario Vargas y Gabriel Zaliasnik querellantes estuvieron presos en el Anexo Penitenciario Capitán Yáber por otra causa —la llamada \"trama bielorrusa\" o \"muñeca bielorrusa\"",
     "fuente": "https://www.pauta.cl/actualidad/2026/10/29/jadue-enfrenta-preparacion-de-juicio-oral-por-caso-farmacias-populares-fiscalia-pide-mas-de-18-anos-de-carcel.html",
     "fuenteLabel": "Pauta"
   },
